@@ -1,0 +1,11 @@
+function Footer() {
+  return (
+    <footer className="bg-dark text-white text-center p-3 mt-5">
+      <p>© 2026 ShopEasy Ecommerce Website</p>
+      <p>Developed by Beejapuram Affroz Banu</p>
+    </footer>
+  );
+}
+
+export default Footer;
+
